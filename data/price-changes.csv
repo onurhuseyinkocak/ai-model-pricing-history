@@ -162,3 +162,13 @@ date,model_id,field,old,new
 2026-12-03,openai/gpt-realtime-2,deprecation_date,,2027-06-01
 2026-12-03,openai/gpt-realtime-2,successor_model,,gpt-realtime-2.1
 2026-12-03,perplexity/google/gemini-4-neon,supports_function_calling,,1
+2026-12-04,mistral/mistral-medium-2604,deprecation_date,,2027-04-30
+2026-12-04,mistral/mistral-medium-2604,successor_model,,mistral/mistral-large-4
+2026-12-04,mistral/mistral-medium-3.5,deprecation_date,,2027-04-30
+2026-12-04,mistral/mistral-medium-3.5,successor_model,,mistral/mistral-large-4
+2026-12-04,perplexity/google/gemini-4-argon,input_per_mtok,2,4
+2026-12-04,perplexity/google/gemini-4-argon,output_per_mtok,10,20
+2026-12-04,perplexity/google/gemini-4-argon,cache_read_per_mtok,0.1,0.2
+2026-12-04,perplexity/google/gemini-4-carbon,input_per_mtok,2,4
+2026-12-04,perplexity/google/gemini-4-carbon,output_per_mtok,10,20
+2026-12-04,perplexity/google/gemini-4-carbon,cache_read_per_mtok,0.1,0.2
