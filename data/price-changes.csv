@@ -188,3 +188,5 @@ date,model_id,field,old,new
 2026-12-05,mistral/mistral-vibe-cli-latest,successor_model,,mistral/mistral-large-4
 2026-12-05,mistral/mistral-vibe-cli-with-tools,deprecation_date,,2027-04-30
 2026-12-05,mistral/mistral-vibe-cli-with-tools,successor_model,,mistral/mistral-large-4
+2026-12-06,openai/gpt-realtime-2.1,supports_vision,,1
+2026-12-06,openai/gpt-realtime-2.1-mini,supports_vision,,1
