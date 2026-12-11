@@ -291,3 +291,8 @@ date,model_id,field,old,new
 2026-12-09,xai/grok-4.5-latest,batch_output_per_mtok,,4.8
 2026-12-09,xai/grok-build-latest,batch_input_per_mtok,,1.6
 2026-12-09,xai/grok-build-latest,batch_output_per_mtok,,4.8
+2026-12-11,gemini/gemini-3.5-transcribe,successor_model,,gemini/gemini-transcribe-1
+2026-12-11,gemini/gemini-3.5-transcribe-live,successor_model,,gemini/gemini-transcribe-live-1
+2026-12-11,gemini/gemini-omni-1.1-flash,deprecation_date,2026-12-03,2026-12-10
+2026-12-11,gemini/gemini-transcribe-1,model,,added
+2026-12-11,gemini/gemini-transcribe-live-1,model,,added
