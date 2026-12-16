@@ -335,3 +335,8 @@ date,model_id,field,old,new
 2026-12-12,dashscope/qwq-plus,deprecation_date,,2026-10-10
 2026-12-12,openai/gpt-6.3-astra,model,,added
 2026-12-12,zai/glm-5.4,model,,added
+2026-12-15,gemini/gemini-decision-2,model,,added
+2026-12-15,gemini/lyria-4,model,,added
+2026-12-15,openai/gpt-6-luna-healthcare,model,,added
+2026-12-15,openai/gpt-6.1-terra-healthcare,model,,added
+2026-12-15,openai/gpt-6.3-astra-healthcare,model,,added
