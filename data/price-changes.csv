@@ -356,3 +356,11 @@ date,model_id,field,old,new
 2026-12-17,perplexity/pplx-decider-v1.1-27b,mode,evaluation,decisions
 2026-12-17,perplexity/pplx-decider-v1.2,mode,evaluation,decisions
 2026-12-17,perplexity/pplx-decider-v1.3,mode,evaluation,decisions
+2026-12-18,cohere/parse-v5.1,model,,added
+2026-12-18,gemini/gemini-2.5-flash-preview-tts,deprecation_date,2026-12-18,2027-01-30
+2026-12-18,gemini/gemini-2.5-pro-preview-tts,deprecation_date,2026-12-18,2027-01-30
+2026-12-18,gemini/gemini-3.1-flash-tts-preview,deprecation_date,2026-12-18,2027-01-30
+2026-12-18,mistral/mistral-5-0-flash,model,,added
+2026-12-18,mistral/mistral-5-0-nano,model,,added
+2026-12-18,mistral/mistral-5-flash,model,,added
+2026-12-18,mistral/mistral-5-nano,model,,added
