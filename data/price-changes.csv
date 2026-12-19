@@ -364,3 +364,5 @@ date,model_id,field,old,new
 2026-12-18,mistral/mistral-5-0-nano,model,,added
 2026-12-18,mistral/mistral-5-flash,model,,added
 2026-12-18,mistral/mistral-5-nano,model,,added
+2026-12-19,gemini/gemini-4-helium-eap,model,,added
+2026-12-19,gemini/gemini-helium,model,,added
